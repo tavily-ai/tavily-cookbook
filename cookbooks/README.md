@@ -25,6 +25,7 @@ If you're new to working with the Tavily API, we recommend starting with our [Ta
 
 ### Crawl
 - [Getting Started](./crawl/getting_started.ipynb): Learn the fundamentals of web crawling with Tavily's crawl and map endpoints, including URL discovery, recursive navigation, and content extraction.
+- [Compare two saved crawls](./crawl/compare_crawls.ipynb): Review changes before reindexing and investigate pages missing from a later crawl.
 - [Crawl to RAG](./crawl/crawl_to_rag.ipynb): Build a complete RAG system by crawling websites and converting content into a searchable knowledge base with vector embeddings and question-answering capabilities.
 - [Agent Grounding](./crawl/agent_grounding.ipynb): Create an intelligent research agent that uses Tavily-LangChain integration to autonomously search, map, and extract web data with LangGraph.
 - [Data Collection](./crawl/data_collection.ipynb): Collect and export website content as organized PDF files, perfect for creating offline archives, research documentation, and building local knowledge bases.
